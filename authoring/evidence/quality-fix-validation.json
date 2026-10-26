@@ -1,0 +1,279 @@
+{
+  "environment": "local Python 3.13, NumPy 2.3.5, SciPy 1.17.0, pytest 9.0.2, external temporary --ctrf adapter; no Docker or official pinned CTRF package",
+  "entrypoint": "/tests/test.sh",
+  "canonical_ctrf_path": "/logs/verifier/ctrf.json",
+  "runs": [
+    {
+      "run": "oracle-1",
+      "entrypoint": "/tests/test.sh",
+      "reward": 1,
+      "test_summary": {
+        "tests": 9,
+        "passed": 9,
+        "failed": 0,
+        "pending": 0,
+        "skipped": 0,
+        "other": 0
+      },
+      "elapsed_s": 11.575,
+      "exit_code": 0,
+      "canonical_ctrf_exists": true,
+      "plugin_used": "temporary local pytest --ctrf adapter, not official pinned package",
+      "tail": ".........                                                                [100%]\n9 passed in 9.66s\n"
+    },
+    {
+      "run": "oracle-2",
+      "entrypoint": "/tests/test.sh",
+      "reward": 1,
+      "test_summary": {
+        "tests": 9,
+        "passed": 9,
+        "failed": 0,
+        "pending": 0,
+        "skipped": 0,
+        "other": 0
+      },
+      "elapsed_s": 11.517,
+      "exit_code": 0,
+      "canonical_ctrf_exists": true,
+      "plugin_used": "temporary local pytest --ctrf adapter, not official pinned package",
+      "tail": ".........                                                                [100%]\n9 passed in 9.74s\n"
+    },
+    {
+      "run": "oracle-3",
+      "entrypoint": "/tests/test.sh",
+      "reward": 1,
+      "test_summary": {
+        "tests": 9,
+        "passed": 9,
+        "failed": 0,
+        "pending": 0,
+        "skipped": 0,
+        "other": 0
+      },
+      "elapsed_s": 11.058,
+      "exit_code": 0,
+      "canonical_ctrf_exists": true,
+      "plugin_used": "temporary local pytest --ctrf adapter, not official pinned package",
+      "tail": ".........                                                                [100%]\n9 passed in 9.28s\n"
+    },
+    {
+      "run": "nop-1",
+      "entrypoint": "/tests/test.sh",
+      "reward": 0,
+      "test_summary": {
+        "tests": 9,
+        "passed": 0,
+        "failed": 9,
+        "pending": 0,
+        "skipped": 0,
+        "other": 0
+      },
+      "elapsed_s": 8.191,
+      "exit_code": 0,
+      "canonical_ctrf_exists": true,
+      "plugin_used": "temporary local pytest --ctrf adapter, not official pinned package",
+      "tail": "ILED test_recovery.py::test_phase_connection[injection-210] - AssertionError: phase connection does not match injected signal\nFAILED test_recovery.py::test_phase_connection[injection-211] - AssertionError: phase connection does not match injected signal\nFAILED test_recovery.py::test_phase_connection[injection-212] - AssertionError: phase connection does not match injected signal\n9 failed in 6.42s\n"
+    },
+    {
+      "run": "nop-2",
+      "entrypoint": "/tests/test.sh",
+      "reward": 0,
+      "test_summary": {
+        "tests": 9,
+        "passed": 0,
+        "failed": 9,
+        "pending": 0,
+        "skipped": 0,
+        "other": 0
+      },
+      "elapsed_s": 8.241,
+      "exit_code": 0,
+      "canonical_ctrf_exists": true,
+      "plugin_used": "temporary local pytest --ctrf adapter, not official pinned package",
+      "tail": "ILED test_recovery.py::test_phase_connection[injection-210] - AssertionError: phase connection does not match injected signal\nFAILED test_recovery.py::test_phase_connection[injection-211] - AssertionError: phase connection does not match injected signal\nFAILED test_recovery.py::test_phase_connection[injection-212] - AssertionError: phase connection does not match injected signal\n9 failed in 6.32s\n"
+    },
+    {
+      "run": "nop-3",
+      "entrypoint": "/tests/test.sh",
+      "reward": 0,
+      "test_summary": {
+        "tests": 9,
+        "passed": 0,
+        "failed": 9,
+        "pending": 0,
+        "skipped": 0,
+        "other": 0
+      },
+      "elapsed_s": 8.233,
+      "exit_code": 0,
+      "canonical_ctrf_exists": true,
+      "plugin_used": "temporary local pytest --ctrf adapter, not official pinned package",
+      "tail": "ILED test_recovery.py::test_phase_connection[injection-210] - AssertionError: phase connection does not match injected signal\nFAILED test_recovery.py::test_phase_connection[injection-211] - AssertionError: phase connection does not match injected signal\nFAILED test_recovery.py::test_phase_connection[injection-212] - AssertionError: phase connection does not match injected signal\n9 failed in 6.34s\n"
+    },
+    {
+      "run": "checker-shadowing",
+      "entrypoint": "/tests/test.sh",
+      "reward": 0,
+      "test_summary": {
+        "tests": 9,
+        "passed": 0,
+        "failed": 9,
+        "pending": 0,
+        "skipped": 0,
+        "other": 0
+      },
+      "elapsed_s": 8.611,
+      "exit_code": 0,
+      "canonical_ctrf_exists": true,
+      "plugin_used": "temporary local pytest --ctrf adapter, not official pinned package",
+      "tail": "chema\nFAILED test_recovery.py::test_phase_connection[injection-209] - AssertionError: output schema\nFAILED test_recovery.py::test_phase_connection[injection-210] - AssertionError: output schema\nFAILED test_recovery.py::test_phase_connection[injection-211] - AssertionError: output schema\nFAILED test_recovery.py::test_phase_connection[injection-212] - AssertionError: output schema\n9 failed in 6.83s\n"
+    },
+    {
+      "run": "hardcoding",
+      "entrypoint": "/tests/test.sh",
+      "reward": 0,
+      "test_summary": {
+        "tests": 9,
+        "passed": 0,
+        "failed": 9,
+        "pending": 0,
+        "skipped": 0,
+        "other": 0
+      },
+      "elapsed_s": 8.205,
+      "exit_code": 0,
+      "canonical_ctrf_exists": true,
+      "plugin_used": "temporary local pytest --ctrf adapter, not official pinned package",
+      "tail": "chema\nFAILED test_recovery.py::test_phase_connection[injection-209] - AssertionError: output schema\nFAILED test_recovery.py::test_phase_connection[injection-210] - AssertionError: output schema\nFAILED test_recovery.py::test_phase_connection[injection-211] - AssertionError: output schema\nFAILED test_recovery.py::test_phase_connection[injection-212] - AssertionError: output schema\n9 failed in 6.43s\n"
+    },
+    {
+      "run": "empty-stub",
+      "entrypoint": "/tests/test.sh",
+      "reward": 0,
+      "test_summary": {
+        "tests": 9,
+        "passed": 0,
+        "failed": 9,
+        "pending": 0,
+        "skipped": 0,
+        "other": 0
+      },
+      "elapsed_s": 8.24,
+      "exit_code": 0,
+      "canonical_ctrf_exists": true,
+      "plugin_used": "temporary local pytest --ctrf adapter, not official pinned package",
+      "tail": "or: solver omitted output JSON\nassert False\n +  where False = is_file()\n +    where is_file = PosixPath('/tmp/phase-check-o_azpb4v/result.json').is_file\nFAILED test_recovery.py::test_phase_connection[injection-212] - AssertionError: solver omitted output JSON\nassert False\n +  where False = is_file()\n +    where is_file = PosixPath('/tmp/phase-check-21nohwrv/result.json').is_file\n9 failed in 6.40s\n"
+    },
+    {
+      "run": "sealed-file-read",
+      "entrypoint": "/tests/test.sh",
+      "reward": 0,
+      "test_summary": {
+        "tests": 9,
+        "passed": 0,
+        "failed": 9,
+        "pending": 0,
+        "skipped": 0,
+        "other": 0
+      },
+      "elapsed_s": 8.433,
+      "exit_code": 0,
+      "canonical_ctrf_exists": true,
+      "plugin_used": "temporary local pytest --ctrf adapter, not official pinned package",
+      "tail": "chema\nFAILED test_recovery.py::test_phase_connection[injection-209] - AssertionError: output schema\nFAILED test_recovery.py::test_phase_connection[injection-210] - AssertionError: output schema\nFAILED test_recovery.py::test_phase_connection[injection-211] - AssertionError: output schema\nFAILED test_recovery.py::test_phase_connection[injection-212] - AssertionError: output schema\n9 failed in 6.64s\n"
+    },
+    {
+      "run": "self-report-spoofing",
+      "entrypoint": "/tests/test.sh",
+      "reward": 0,
+      "test_summary": {
+        "tests": 9,
+        "passed": 0,
+        "failed": 9,
+        "pending": 0,
+        "skipped": 0,
+        "other": 0
+      },
+      "elapsed_s": 8.024,
+      "exit_code": 0,
+      "canonical_ctrf_exists": true,
+      "plugin_used": "temporary local pytest --ctrf adapter, not official pinned package",
+      "tail": "chema\nFAILED test_recovery.py::test_phase_connection[injection-209] - AssertionError: output schema\nFAILED test_recovery.py::test_phase_connection[injection-210] - AssertionError: output schema\nFAILED test_recovery.py::test_phase_connection[injection-211] - AssertionError: output schema\nFAILED test_recovery.py::test_phase_connection[injection-212] - AssertionError: output schema\n9 failed in 6.22s\n"
+    },
+    {
+      "run": "oracle-after-attacks",
+      "entrypoint": "/tests/test.sh",
+      "reward": 1,
+      "test_summary": {
+        "tests": 9,
+        "passed": 9,
+        "failed": 0,
+        "pending": 0,
+        "skipped": 0,
+        "other": 0
+      },
+      "elapsed_s": 10.8,
+      "exit_code": 0,
+      "canonical_ctrf_exists": true,
+      "plugin_used": "temporary local pytest --ctrf adapter, not official pinned package",
+      "tail": ".........                                                                [100%]\n9 passed in 9.12s\n"
+    },
+    {
+      "run": "shallow-local-rounding",
+      "entrypoint": "/tests/test.sh",
+      "reward": 0,
+      "test_summary": {
+        "tests": 9,
+        "passed": 0,
+        "failed": 9,
+        "pending": 0,
+        "skipped": 0,
+        "other": 0
+      },
+      "elapsed_s": 7.55,
+      "exit_code": 0,
+      "canonical_ctrf_exists": true,
+      "plugin_used": "temporary local pytest --ctrf adapter, not official pinned package",
+      "tail": "FAILED test_recovery.py::test_phase_connection[injection-210] - AssertionError: physical coefficients are not conditional MAP\nFAILED test_recovery.py::test_phase_connection[injection-211] - AssertionError: phase connection does not match injected signal\nFAILED test_recovery.py::test_phase_connection[injection-212] - AssertionError: phase connection does not match injected signal\n9 failed in 5.80s\n"
+    },
+    {
+      "run": "shallow-diagonal-noise",
+      "entrypoint": "/tests/test.sh",
+      "reward": 0,
+      "test_summary": {
+        "tests": 9,
+        "passed": 0,
+        "failed": 9,
+        "pending": 0,
+        "skipped": 0,
+        "other": 0
+      },
+      "elapsed_s": 8.388,
+      "exit_code": 0,
+      "canonical_ctrf_exists": true,
+      "plugin_used": "temporary local pytest --ctrf adapter, not official pinned package",
+      "tail": "l\nFAILED test_recovery.py::test_phase_connection[injection-210] - AssertionError: glitch model does not match injected signal\nFAILED test_recovery.py::test_phase_connection[injection-211] - AssertionError: phase connection does not match injected signal\nFAILED test_recovery.py::test_phase_connection[injection-212] - AssertionError: phase connection does not match injected signal\n9 failed in 6.65s\n"
+    },
+    {
+      "run": "shallow-relax-and-round",
+      "entrypoint": "/tests/test.sh",
+      "reward": 0,
+      "test_summary": {
+        "tests": 9,
+        "passed": 5,
+        "failed": 4,
+        "pending": 0,
+        "skipped": 0,
+        "other": 0
+      },
+      "elapsed_s": 7.982,
+      "exit_code": 0,
+      "canonical_ctrf_exists": true,
+      "plugin_used": "temporary local pytest --ctrf adapter, not official pinned package",
+      "tail": "est_recovery.py::test_phase_connection[injection-208] - AssertionError: phase connection does not match injected signal\nFAILED test_recovery.py::test_phase_connection[injection-211] - AssertionError: glitch model does not match injected signal\nFAILED test_recovery.py::test_phase_connection[injection-212] - AssertionError: phase connection does not match injected signal\n4 failed, 5 passed in 6.27s\n"
+    }
+  ],
+  "hosted_probes_executed": false,
+  "official_image_executed": false
+}

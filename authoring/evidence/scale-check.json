@@ -1,0 +1,26 @@
+[
+  {
+    "seed": 8101,
+    "n_observations": 224,
+    "n_calibrations": 20,
+    "segments": 12,
+    "elapsed_s": 0.5641,
+    "correct_discrete": true
+  },
+  {
+    "seed": 8221,
+    "n_observations": 224,
+    "n_calibrations": 20,
+    "segments": 12,
+    "elapsed_s": 0.5631,
+    "correct_discrete": true
+  },
+  {
+    "seed": 8531,
+    "n_observations": 224,
+    "n_calibrations": 20,
+    "segments": 12,
+    "elapsed_s": 0.5647,
+    "correct_discrete": true
+  }
+]

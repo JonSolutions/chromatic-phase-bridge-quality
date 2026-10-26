@@ -1,0 +1,35 @@
+[
+  {
+    "seed": 612379,
+    "case_id": 301,
+    "nseg": 3,
+    "enumerated": 1620,
+    "match": true,
+    "opt_chi2": 71.14852268647225,
+    "reference_chi2": 71.1485226864722,
+    "abs_chi_difference": 4.263256414560601e-14,
+    "seconds": 1.656
+  },
+  {
+    "seed": 614310,
+    "case_id": 303,
+    "nseg": 3,
+    "enumerated": 1620,
+    "match": true,
+    "opt_chi2": 67.07285877650294,
+    "reference_chi2": 67.07285877650288,
+    "abs_chi_difference": 5.684341886080802e-14,
+    "seconds": 1.712
+  },
+  {
+    "seed": 616241,
+    "case_id": 305,
+    "nseg": 3,
+    "enumerated": 1620,
+    "match": true,
+    "opt_chi2": 78.60156036666267,
+    "reference_chi2": 78.60156036666262,
+    "abs_chi_difference": 4.263256414560601e-14,
+    "seconds": 1.686
+  }
+]

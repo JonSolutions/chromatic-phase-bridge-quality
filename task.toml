@@ -1,0 +1,44 @@
+schema_version = "1.4"
+artifacts = ["/app/recover.py"]
+
+[task]
+name = "afterquery/chromatic-phase-bridge"
+description = "Recover phase-connected pulsar timing residuals while separating pulse-turn ambiguities, chromatic propagation, receiver calibration changes, correlated noise, and spin-glitch hypotheses."
+authors = [{ name = "James Balamuta", email = "jamesbalutatre@gmail.com" }]
+keywords = ["pulse phase connection", "mixed-integer inference", "correlated Gaussian noise", "receiver calibration", "injection recovery"]
+
+[metadata]
+author_name = "James Balamuta"
+author_email = "jamesbalutatre@gmail.com"
+author_organization = "Independent Researcher"
+author_profile = "https://www.linkedin.com/in/jamesbalamuta"
+conflicts_of_interest = "None"
+domain = "mathematical-sciences"
+field = "applied-mathematics"
+subfield = "statistical scientific computing for timing and sensor-calibration inference"
+category = "Science"
+subcategory = "Applied Mathematics & Scientific Computing"
+tags = ["pulse phase connection", "mixed-integer inference", "correlated Gaussian noise", "receiver calibration", "injection recovery"]
+expert_time_estimate_hours = 12.0
+relevant_experience = "Independent research work in numerical inference, latent-variable estimation, and scientific software verification. This task applies those methods to a literature-grounded pulsar-timing injection study; no telescope-observing experience is claimed."
+difficulty_explanation = "This is a seeded synthetic injection-recovery study, not real telescope data. In a real timing group, a timing analyst or scientific software researcher would use this kind of stress test before trusting a coherent fit across hardware changes. The human difficulty is deriving and validating a mixed discrete-continuous Gaussian model in which integer pulse turns, an uncertain backend-2 timing step, a possible spin glitch, chromatic dispersion, scattering, receiver offsets, shared Fourier noise, and session jitter can imitate one another. A strong numerical statistician has a tractable route through conditional linear algebra plus bounded global search, but several plausible shortcuts give internally smooth yet physically wrong models. Agent difficulty comes from maintaining all of those coupled semantics across unseen schedules rather than from input size, obscure facts, or short time limits."
+solution_explanation = "For each pair of backend-step and glitch hypotheses, construct the full weighted Gaussian linear model with the active physical columns and nuisance priors. Eliminate the continuous coefficients, solve the remaining bounded integer quadratic problem globally, refit the continuous conditional optimum, add the two model-selection penalties, and select the deterministic best hypothesis. Evaluate held-out predictions from the fitted physical mean only."
+verification_explanation = "A disclosed seeded generator creates synthetic schedules and latent injections without importing or calling the reference solver. The sealed verifier independently rebuilds the public linear model, checks discrete recovery, recomputes the conditional Gaussian optimum, and verifies physical coefficients, objective, and held-out predictions with absolute tolerances 0.016, 0.8, and 0.024 cycles respectively (the objective bound is in chi-square units). These generous numerical budgets were checked against an independent least-squares oracle on nine selected injections: maximum actual differences 1.2e-10 coefficients, 1.2e-12 objective, and 1.1e-11 prediction cycles. A 0.28-cycle latent-injection identifiability guard applies only to seeded test selection, not submitted results; the largest selected gap is 0.1271 cycles. Each submitted file runs unprivileged with 75s wall/55s CPU and 2 MiB file-size limits, and only the declared artifact is graded."
+
+[verifier]
+timeout_sec = 1200.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+
+[agent]
+timeout_sec = 14400.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0
+network_mode = "public"

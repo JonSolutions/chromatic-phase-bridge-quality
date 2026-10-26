@@ -1,0 +1,1609 @@
+{
+  "schema_version": 2,
+  "source": "seeded injection, not actual telescope data",
+  "case_id": 2,
+  "reference_freq_mhz": 1400.0,
+  "dm_knots_day": [
+    0.0,
+    80.0,
+    160.0,
+    240.0
+  ],
+  "glitch_candidates_day": [
+    80.0,
+    112.0,
+    144.0,
+    176.0
+  ],
+  "backend2_step_candidates_day": [
+    72.0,
+    128.0,
+    184.0
+  ],
+  "segment_count": 8,
+  "max_bridge": 4,
+  "red_fourier_sd_cycles": 0.034,
+  "epoch_jitter_sd_cycles": 0.014,
+  "prior_mean": [
+    0.07,
+    0.12,
+    -0.045,
+    0.08,
+    0.06,
+    -0.02,
+    0.03,
+    0.035,
+    0.025,
+    -0.055,
+    -0.035,
+    0.08,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "prior_sd": [
+    0.32,
+    0.38,
+    0.23,
+    0.22,
+    0.22,
+    0.22,
+    0.22,
+    0.12,
+    0.14,
+    0.14,
+    0.14,
+    0.14,
+    0.52,
+    0.45,
+    0.27
+  ],
+  "glitch_penalty": 8.0,
+  "backend2_step_penalty": 6.0,
+  "observation": [
+    {
+      "t": 1.99499,
+      "freq_mhz": 813.1425,
+      "backend": 0,
+      "segment": 0,
+      "epoch": 0,
+      "phase_cycles": -0.45413277,
+      "sigma_cycles": 0.014957
+    },
+    {
+      "t": 1.99499,
+      "freq_mhz": 1261.0381,
+      "backend": 0,
+      "segment": 0,
+      "epoch": 0,
+      "phase_cycles": -0.25480999,
+      "sigma_cycles": 0.014447
+    },
+    {
+      "t": 1.99499,
+      "freq_mhz": 2243.6558,
+      "backend": 1,
+      "segment": 0,
+      "epoch": 0,
+      "phase_cycles": -0.05109922,
+      "sigma_cycles": 0.009739
+    },
+    {
+      "t": 1.99499,
+      "freq_mhz": 1502.1542,
+      "backend": 2,
+      "segment": 0,
+      "epoch": 0,
+      "phase_cycles": -0.23434012,
+      "sigma_cycles": 0.016175
+    },
+    {
+      "t": 2.37948,
+      "freq_mhz": 1505.3785,
+      "backend": 1,
+      "segment": 0,
+      "epoch": 1,
+      "phase_cycles": -0.0860468,
+      "sigma_cycles": 0.015797
+    },
+    {
+      "t": 2.37948,
+      "freq_mhz": 1901.4879,
+      "backend": 0,
+      "segment": 0,
+      "epoch": 1,
+      "phase_cycles": -0.13815312,
+      "sigma_cycles": 0.011609
+    },
+    {
+      "t": 2.37948,
+      "freq_mhz": 1253.9888,
+      "backend": 0,
+      "segment": 0,
+      "epoch": 1,
+      "phase_cycles": -0.20645717,
+      "sigma_cycles": 0.014606
+    },
+    {
+      "t": 2.37948,
+      "freq_mhz": 811.4443,
+      "backend": 0,
+      "segment": 0,
+      "epoch": 1,
+      "phase_cycles": -0.48374757,
+      "sigma_cycles": 0.016412
+    },
+    {
+      "t": 2.37948,
+      "freq_mhz": 2234.9362,
+      "backend": 2,
+      "segment": 0,
+      "epoch": 1,
+      "phase_cycles": -0.20232389,
+      "sigma_cycles": 0.011882
+    },
+    {
+      "t": 2.37948,
+      "freq_mhz": 967.0679,
+      "backend": 2,
+      "segment": 0,
+      "epoch": 1,
+      "phase_cycles": -0.3173754,
+      "sigma_cycles": 0.014355
+    },
+    {
+      "t": 2.61355,
+      "freq_mhz": 991.0805,
+      "backend": 2,
+      "segment": 0,
+      "epoch": 2,
+      "phase_cycles": -0.34644195,
+      "sigma_cycles": 0.015536
+    },
+    {
+      "t": 2.61355,
+      "freq_mhz": 2250.6918,
+      "backend": 2,
+      "segment": 0,
+      "epoch": 2,
+      "phase_cycles": -0.20725386,
+      "sigma_cycles": 0.014029
+    },
+    {
+      "t": 2.61355,
+      "freq_mhz": 832.1054,
+      "backend": 0,
+      "segment": 0,
+      "epoch": 2,
+      "phase_cycles": -0.47069754,
+      "sigma_cycles": 0.011574
+    },
+    {
+      "t": 2.61355,
+      "freq_mhz": 1907.8571,
+      "backend": 0,
+      "segment": 0,
+      "epoch": 2,
+      "phase_cycles": -0.16251701,
+      "sigma_cycles": 0.017386
+    },
+    {
+      "t": 2.61355,
+      "freq_mhz": 1256.7254,
+      "backend": 0,
+      "segment": 0,
+      "epoch": 2,
+      "phase_cycles": -0.24028504,
+      "sigma_cycles": 0.009265
+    },
+    {
+      "t": 2.61355,
+      "freq_mhz": 1510.3118,
+      "backend": 1,
+      "segment": 0,
+      "epoch": 2,
+      "phase_cycles": -0.12814335,
+      "sigma_cycles": 0.016773
+    },
+    {
+      "t": 32.81278,
+      "freq_mhz": 1270.7531,
+      "backend": 0,
+      "segment": 1,
+      "epoch": 3,
+      "phase_cycles": 1.92797581,
+      "sigma_cycles": 0.013727
+    },
+    {
+      "t": 32.81278,
+      "freq_mhz": 986.6017,
+      "backend": 2,
+      "segment": 1,
+      "epoch": 3,
+      "phase_cycles": 1.87935079,
+      "sigma_cycles": 0.012745
+    },
+    {
+      "t": 32.81278,
+      "freq_mhz": 1898.7427,
+      "backend": 0,
+      "segment": 1,
+      "epoch": 3,
+      "phase_cycles": 1.96042829,
+      "sigma_cycles": 0.00934
+    },
+    {
+      "t": 32.81278,
+      "freq_mhz": 2228.89,
+      "backend": 2,
+      "segment": 1,
+      "epoch": 3,
+      "phase_cycles": 1.92687086,
+      "sigma_cycles": 0.018705
+    },
+    {
+      "t": 32.81278,
+      "freq_mhz": 1509.5601,
+      "backend": 1,
+      "segment": 1,
+      "epoch": 3,
+      "phase_cycles": 2.05813442,
+      "sigma_cycles": 0.016887
+    },
+    {
+      "t": 32.81278,
+      "freq_mhz": 819.5826,
+      "backend": 0,
+      "segment": 1,
+      "epoch": 3,
+      "phase_cycles": 1.79938466,
+      "sigma_cycles": 0.014332
+    },
+    {
+      "t": 33.22644,
+      "freq_mhz": 1502.5474,
+      "backend": 1,
+      "segment": 1,
+      "epoch": 4,
+      "phase_cycles": 2.049475,
+      "sigma_cycles": 0.017843
+    },
+    {
+      "t": 33.22644,
+      "freq_mhz": 1272.4009,
+      "backend": 0,
+      "segment": 1,
+      "epoch": 4,
+      "phase_cycles": 1.92339459,
+      "sigma_cycles": 0.011292
+    },
+    {
+      "t": 33.22644,
+      "freq_mhz": 1899.1041,
+      "backend": 0,
+      "segment": 1,
+      "epoch": 4,
+      "phase_cycles": 1.95121634,
+      "sigma_cycles": 0.015951
+    },
+    {
+      "t": 33.22644,
+      "freq_mhz": 968.886,
+      "backend": 2,
+      "segment": 1,
+      "epoch": 4,
+      "phase_cycles": 1.88908146,
+      "sigma_cycles": 0.011194
+    },
+    {
+      "t": 33.22644,
+      "freq_mhz": 814.0092,
+      "backend": 0,
+      "segment": 1,
+      "epoch": 4,
+      "phase_cycles": 1.78498428,
+      "sigma_cycles": 0.018383
+    },
+    {
+      "t": 33.22644,
+      "freq_mhz": 2249.4097,
+      "backend": 2,
+      "segment": 1,
+      "epoch": 4,
+      "phase_cycles": 1.89333139,
+      "sigma_cycles": 0.01788
+    },
+    {
+      "t": 33.54577,
+      "freq_mhz": 1258.3852,
+      "backend": 0,
+      "segment": 1,
+      "epoch": 5,
+      "phase_cycles": 1.95330332,
+      "sigma_cycles": 0.017283
+    },
+    {
+      "t": 33.54577,
+      "freq_mhz": 1498.8775,
+      "backend": 2,
+      "segment": 1,
+      "epoch": 5,
+      "phase_cycles": 1.94680681,
+      "sigma_cycles": 0.011569
+    },
+    {
+      "t": 33.54577,
+      "freq_mhz": 811.7432,
+      "backend": 0,
+      "segment": 1,
+      "epoch": 5,
+      "phase_cycles": 1.81983139,
+      "sigma_cycles": 0.010009
+    },
+    {
+      "t": 33.54577,
+      "freq_mhz": 2237.6652,
+      "backend": 1,
+      "segment": 1,
+      "epoch": 5,
+      "phase_cycles": 2.0586717,
+      "sigma_cycles": 0.011013
+    },
+    {
+      "t": 33.83692,
+      "freq_mhz": 824.6545,
+      "backend": 0,
+      "segment": 1,
+      "epoch": 6,
+      "phase_cycles": 1.80215381,
+      "sigma_cycles": 0.015254
+    },
+    {
+      "t": 33.83692,
+      "freq_mhz": 967.9467,
+      "backend": 1,
+      "segment": 1,
+      "epoch": 6,
+      "phase_cycles": 1.99820776,
+      "sigma_cycles": 0.017094
+    },
+    {
+      "t": 33.83692,
+      "freq_mhz": 1256.0139,
+      "backend": 0,
+      "segment": 1,
+      "epoch": 6,
+      "phase_cycles": 1.91730946,
+      "sigma_cycles": 0.0095
+    },
+    {
+      "t": 33.83692,
+      "freq_mhz": 1909.5548,
+      "backend": 0,
+      "segment": 1,
+      "epoch": 6,
+      "phase_cycles": 1.94632915,
+      "sigma_cycles": 0.011905
+    },
+    {
+      "t": 33.83692,
+      "freq_mhz": 2241.5743,
+      "backend": 1,
+      "segment": 1,
+      "epoch": 6,
+      "phase_cycles": 2.05940007,
+      "sigma_cycles": 0.012817
+    },
+    {
+      "t": 33.83692,
+      "freq_mhz": 1508.6328,
+      "backend": 2,
+      "segment": 1,
+      "epoch": 6,
+      "phase_cycles": 1.91369121,
+      "sigma_cycles": 0.013126
+    },
+    {
+      "t": 63.70187,
+      "freq_mhz": 981.2781,
+      "backend": 2,
+      "segment": 2,
+      "epoch": 7,
+      "phase_cycles": 4.11459945,
+      "sigma_cycles": 0.012454
+    },
+    {
+      "t": 63.70187,
+      "freq_mhz": 1269.4439,
+      "backend": 1,
+      "segment": 2,
+      "epoch": 7,
+      "phase_cycles": 4.22657581,
+      "sigma_cycles": 0.012826
+    },
+    {
+      "t": 63.70187,
+      "freq_mhz": 807.6947,
+      "backend": 2,
+      "segment": 2,
+      "epoch": 7,
+      "phase_cycles": 4.12728506,
+      "sigma_cycles": 0.014884
+    },
+    {
+      "t": 63.70187,
+      "freq_mhz": 2233.9729,
+      "backend": 2,
+      "segment": 2,
+      "epoch": 7,
+      "phase_cycles": 4.03634161,
+      "sigma_cycles": 0.010529
+    },
+    {
+      "t": 63.70187,
+      "freq_mhz": 1505.9884,
+      "backend": 1,
+      "segment": 2,
+      "epoch": 7,
+      "phase_cycles": 4.20937363,
+      "sigma_cycles": 0.016834
+    },
+    {
+      "t": 63.70187,
+      "freq_mhz": 1891.8461,
+      "backend": 2,
+      "segment": 2,
+      "epoch": 7,
+      "phase_cycles": 4.02938761,
+      "sigma_cycles": 0.01292
+    },
+    {
+      "t": 64.1467,
+      "freq_mhz": 1270.4065,
+      "backend": 1,
+      "segment": 2,
+      "epoch": 8,
+      "phase_cycles": 4.21490046,
+      "sigma_cycles": 0.012473
+    },
+    {
+      "t": 64.1467,
+      "freq_mhz": 1493.5029,
+      "backend": 2,
+      "segment": 2,
+      "epoch": 8,
+      "phase_cycles": 4.08177761,
+      "sigma_cycles": 0.014707
+    },
+    {
+      "t": 64.1467,
+      "freq_mhz": 2248.1137,
+      "backend": 1,
+      "segment": 2,
+      "epoch": 8,
+      "phase_cycles": 4.19059821,
+      "sigma_cycles": 0.014879
+    },
+    {
+      "t": 64.1467,
+      "freq_mhz": 819.9869,
+      "backend": 2,
+      "segment": 2,
+      "epoch": 8,
+      "phase_cycles": 4.11899745,
+      "sigma_cycles": 0.011347
+    },
+    {
+      "t": 64.5316,
+      "freq_mhz": 1263.0443,
+      "backend": 2,
+      "segment": 2,
+      "epoch": 9,
+      "phase_cycles": 4.12899195,
+      "sigma_cycles": 0.018913
+    },
+    {
+      "t": 64.5316,
+      "freq_mhz": 2245.2226,
+      "backend": 1,
+      "segment": 2,
+      "epoch": 9,
+      "phase_cycles": 4.20886157,
+      "sigma_cycles": 0.011522
+    },
+    {
+      "t": 64.5316,
+      "freq_mhz": 1500.8496,
+      "backend": 2,
+      "segment": 2,
+      "epoch": 9,
+      "phase_cycles": 4.09733952,
+      "sigma_cycles": 0.011574
+    },
+    {
+      "t": 64.5316,
+      "freq_mhz": 811.9443,
+      "backend": 1,
+      "segment": 2,
+      "epoch": 9,
+      "phase_cycles": 4.18746193,
+      "sigma_cycles": 0.011097
+    },
+    {
+      "t": 64.5316,
+      "freq_mhz": 990.4201,
+      "backend": 1,
+      "segment": 2,
+      "epoch": 9,
+      "phase_cycles": 4.22746581,
+      "sigma_cycles": 0.016594
+    },
+    {
+      "t": 64.5316,
+      "freq_mhz": 1897.9708,
+      "backend": 1,
+      "segment": 2,
+      "epoch": 9,
+      "phase_cycles": 4.20791965,
+      "sigma_cycles": 0.015696
+    },
+    {
+      "t": 94.61907,
+      "freq_mhz": 1256.5042,
+      "backend": 1,
+      "segment": 3,
+      "epoch": 10,
+      "phase_cycles": 3.17370309,
+      "sigma_cycles": 0.015541
+    },
+    {
+      "t": 94.61907,
+      "freq_mhz": 809.1488,
+      "backend": 2,
+      "segment": 3,
+      "epoch": 10,
+      "phase_cycles": 3.13481878,
+      "sigma_cycles": 0.010259
+    },
+    {
+      "t": 94.61907,
+      "freq_mhz": 2247.9043,
+      "backend": 1,
+      "segment": 3,
+      "epoch": 10,
+      "phase_cycles": 3.13032565,
+      "sigma_cycles": 0.014648
+    },
+    {
+      "t": 94.61907,
+      "freq_mhz": 1505.4882,
+      "backend": 2,
+      "segment": 3,
+      "epoch": 10,
+      "phase_cycles": 3.01891627,
+      "sigma_cycles": 0.015389
+    },
+    {
+      "t": 94.90891,
+      "freq_mhz": 1912.4089,
+      "backend": 1,
+      "segment": 3,
+      "epoch": 11,
+      "phase_cycles": 3.13178938,
+      "sigma_cycles": 0.014352
+    },
+    {
+      "t": 94.90891,
+      "freq_mhz": 1497.3048,
+      "backend": 2,
+      "segment": 3,
+      "epoch": 11,
+      "phase_cycles": 3.00695607,
+      "sigma_cycles": 0.012985
+    },
+    {
+      "t": 94.90891,
+      "freq_mhz": 2236.1472,
+      "backend": 1,
+      "segment": 3,
+      "epoch": 11,
+      "phase_cycles": 3.10889102,
+      "sigma_cycles": 0.010058
+    },
+    {
+      "t": 94.90891,
+      "freq_mhz": 812.636,
+      "backend": 1,
+      "segment": 3,
+      "epoch": 11,
+      "phase_cycles": 3.15360869,
+      "sigma_cycles": 0.015126
+    },
+    {
+      "t": 94.90891,
+      "freq_mhz": 992.7819,
+      "backend": 1,
+      "segment": 3,
+      "epoch": 11,
+      "phase_cycles": 3.16887969,
+      "sigma_cycles": 0.013603
+    },
+    {
+      "t": 94.90891,
+      "freq_mhz": 1255.3073,
+      "backend": 2,
+      "segment": 3,
+      "epoch": 11,
+      "phase_cycles": 3.0319159,
+      "sigma_cycles": 0.01825
+    },
+    {
+      "t": 95.28962,
+      "freq_mhz": 989.256,
+      "backend": 2,
+      "segment": 3,
+      "epoch": 12,
+      "phase_cycles": 3.09756698,
+      "sigma_cycles": 0.01831
+    },
+    {
+      "t": 95.28962,
+      "freq_mhz": 1251.6123,
+      "backend": 2,
+      "segment": 3,
+      "epoch": 12,
+      "phase_cycles": 3.02700097,
+      "sigma_cycles": 0.009596
+    },
+    {
+      "t": 95.28962,
+      "freq_mhz": 1887.0695,
+      "backend": 1,
+      "segment": 3,
+      "epoch": 12,
+      "phase_cycles": 3.10752246,
+      "sigma_cycles": 0.01592
+    },
+    {
+      "t": 95.28962,
+      "freq_mhz": 1509.555,
+      "backend": 1,
+      "segment": 3,
+      "epoch": 12,
+      "phase_cycles": 3.12462182,
+      "sigma_cycles": 0.016309
+    },
+    {
+      "t": 95.28962,
+      "freq_mhz": 813.3838,
+      "backend": 1,
+      "segment": 3,
+      "epoch": 12,
+      "phase_cycles": 3.13863757,
+      "sigma_cycles": 0.011531
+    },
+    {
+      "t": 95.28962,
+      "freq_mhz": 2244.0882,
+      "backend": 2,
+      "segment": 3,
+      "epoch": 12,
+      "phase_cycles": 2.94256922,
+      "sigma_cycles": 0.012138
+    },
+    {
+      "t": 95.54338,
+      "freq_mhz": 2238.7282,
+      "backend": 2,
+      "segment": 3,
+      "epoch": 13,
+      "phase_cycles": 2.96672682,
+      "sigma_cycles": 0.016791
+    },
+    {
+      "t": 95.54338,
+      "freq_mhz": 1504.784,
+      "backend": 1,
+      "segment": 3,
+      "epoch": 13,
+      "phase_cycles": 3.15453437,
+      "sigma_cycles": 0.015808
+    },
+    {
+      "t": 95.54338,
+      "freq_mhz": 1268.4317,
+      "backend": 1,
+      "segment": 3,
+      "epoch": 13,
+      "phase_cycles": 3.172482,
+      "sigma_cycles": 0.0145
+    },
+    {
+      "t": 95.54338,
+      "freq_mhz": 814.4244,
+      "backend": 2,
+      "segment": 3,
+      "epoch": 13,
+      "phase_cycles": 3.1007806,
+      "sigma_cycles": 0.016762
+    },
+    {
+      "t": 125.47616,
+      "freq_mhz": 825.3757,
+      "backend": 1,
+      "segment": 4,
+      "epoch": 14,
+      "phase_cycles": 4.27288951,
+      "sigma_cycles": 0.010268
+    },
+    {
+      "t": 125.47616,
+      "freq_mhz": 1248.6322,
+      "backend": 2,
+      "segment": 4,
+      "epoch": 14,
+      "phase_cycles": 4.17887191,
+      "sigma_cycles": 0.017886
+    },
+    {
+      "t": 125.47616,
+      "freq_mhz": 978.7368,
+      "backend": 1,
+      "segment": 4,
+      "epoch": 14,
+      "phase_cycles": 4.29575582,
+      "sigma_cycles": 0.009242
+    },
+    {
+      "t": 125.47616,
+      "freq_mhz": 2247.9423,
+      "backend": 1,
+      "segment": 4,
+      "epoch": 14,
+      "phase_cycles": 4.22855712,
+      "sigma_cycles": 0.01829
+    },
+    {
+      "t": 125.47616,
+      "freq_mhz": 1900.1834,
+      "backend": 1,
+      "segment": 4,
+      "epoch": 14,
+      "phase_cycles": 4.29379582,
+      "sigma_cycles": 0.017286
+    },
+    {
+      "t": 125.47616,
+      "freq_mhz": 1500.2806,
+      "backend": 2,
+      "segment": 4,
+      "epoch": 14,
+      "phase_cycles": 4.15698041,
+      "sigma_cycles": 0.012206
+    },
+    {
+      "t": 125.87732,
+      "freq_mhz": 1259.1636,
+      "backend": 2,
+      "segment": 4,
+      "epoch": 15,
+      "phase_cycles": 4.20009297,
+      "sigma_cycles": 0.010895
+    },
+    {
+      "t": 125.87732,
+      "freq_mhz": 991.4919,
+      "backend": 2,
+      "segment": 4,
+      "epoch": 15,
+      "phase_cycles": 4.21003555,
+      "sigma_cycles": 0.016779
+    },
+    {
+      "t": 125.87732,
+      "freq_mhz": 2242.8225,
+      "backend": 2,
+      "segment": 4,
+      "epoch": 15,
+      "phase_cycles": 4.13339749,
+      "sigma_cycles": 0.016872
+    },
+    {
+      "t": 125.87732,
+      "freq_mhz": 1511.5787,
+      "backend": 1,
+      "segment": 4,
+      "epoch": 15,
+      "phase_cycles": 4.28750759,
+      "sigma_cycles": 0.016295
+    },
+    {
+      "t": 125.87732,
+      "freq_mhz": 832.3736,
+      "backend": 1,
+      "segment": 4,
+      "epoch": 15,
+      "phase_cycles": 4.29772183,
+      "sigma_cycles": 0.014789
+    },
+    {
+      "t": 125.87732,
+      "freq_mhz": 1911.4188,
+      "backend": 1,
+      "segment": 4,
+      "epoch": 15,
+      "phase_cycles": 4.2555354,
+      "sigma_cycles": 0.010421
+    },
+    {
+      "t": 126.22168,
+      "freq_mhz": 809.6003,
+      "backend": 2,
+      "segment": 4,
+      "epoch": 16,
+      "phase_cycles": 4.1942624,
+      "sigma_cycles": 0.015445
+    },
+    {
+      "t": 126.22168,
+      "freq_mhz": 1248.907,
+      "backend": 1,
+      "segment": 4,
+      "epoch": 16,
+      "phase_cycles": 4.27230632,
+      "sigma_cycles": 0.011691
+    },
+    {
+      "t": 126.22168,
+      "freq_mhz": 2236.4784,
+      "backend": 2,
+      "segment": 4,
+      "epoch": 16,
+      "phase_cycles": 4.10492806,
+      "sigma_cycles": 0.013035
+    },
+    {
+      "t": 126.22168,
+      "freq_mhz": 1498.1265,
+      "backend": 1,
+      "segment": 4,
+      "epoch": 16,
+      "phase_cycles": 4.28725248,
+      "sigma_cycles": 0.016202
+    },
+    {
+      "t": 156.18825,
+      "freq_mhz": 2236.1494,
+      "backend": 2,
+      "segment": 5,
+      "epoch": 17,
+      "phase_cycles": 4.74012548,
+      "sigma_cycles": 0.009122
+    },
+    {
+      "t": 156.18825,
+      "freq_mhz": 830.5292,
+      "backend": 1,
+      "segment": 5,
+      "epoch": 17,
+      "phase_cycles": 4.53093791,
+      "sigma_cycles": 0.014956
+    },
+    {
+      "t": 156.18825,
+      "freq_mhz": 1511.3354,
+      "backend": 1,
+      "segment": 5,
+      "epoch": 17,
+      "phase_cycles": 4.56936781,
+      "sigma_cycles": 0.018689
+    },
+    {
+      "t": 156.18825,
+      "freq_mhz": 1250.9967,
+      "backend": 2,
+      "segment": 5,
+      "epoch": 17,
+      "phase_cycles": 4.79344557,
+      "sigma_cycles": 0.018184
+    },
+    {
+      "t": 156.18825,
+      "freq_mhz": 971.3589,
+      "backend": 2,
+      "segment": 5,
+      "epoch": 17,
+      "phase_cycles": 4.81466436,
+      "sigma_cycles": 0.014253
+    },
+    {
+      "t": 156.18825,
+      "freq_mhz": 1907.1181,
+      "backend": 1,
+      "segment": 5,
+      "epoch": 17,
+      "phase_cycles": 4.50797748,
+      "sigma_cycles": 0.018178
+    },
+    {
+      "t": 156.76513,
+      "freq_mhz": 1247.618,
+      "backend": 1,
+      "segment": 5,
+      "epoch": 18,
+      "phase_cycles": 4.54146397,
+      "sigma_cycles": 0.010197
+    },
+    {
+      "t": 156.76513,
+      "freq_mhz": 2247.8747,
+      "backend": 2,
+      "segment": 5,
+      "epoch": 18,
+      "phase_cycles": 4.73382808,
+      "sigma_cycles": 0.013808
+    },
+    {
+      "t": 156.76513,
+      "freq_mhz": 1493.3961,
+      "backend": 1,
+      "segment": 5,
+      "epoch": 18,
+      "phase_cycles": 4.56731793,
+      "sigma_cycles": 0.018938
+    },
+    {
+      "t": 156.76513,
+      "freq_mhz": 820.3864,
+      "backend": 2,
+      "segment": 5,
+      "epoch": 18,
+      "phase_cycles": 4.82734468,
+      "sigma_cycles": 0.016833
+    },
+    {
+      "t": 157.07932,
+      "freq_mhz": 1260.7189,
+      "backend": 1,
+      "segment": 5,
+      "epoch": 19,
+      "phase_cycles": 4.57164146,
+      "sigma_cycles": 0.0182
+    },
+    {
+      "t": 157.07932,
+      "freq_mhz": 820.4869,
+      "backend": 2,
+      "segment": 5,
+      "epoch": 19,
+      "phase_cycles": 4.83315187,
+      "sigma_cycles": 0.011571
+    },
+    {
+      "t": 157.07932,
+      "freq_mhz": 990.9047,
+      "backend": 1,
+      "segment": 5,
+      "epoch": 19,
+      "phase_cycles": 4.5592004,
+      "sigma_cycles": 0.011646
+    },
+    {
+      "t": 157.07932,
+      "freq_mhz": 2231.0897,
+      "backend": 1,
+      "segment": 5,
+      "epoch": 19,
+      "phase_cycles": 4.54639969,
+      "sigma_cycles": 0.013599
+    },
+    {
+      "t": 157.07932,
+      "freq_mhz": 1502.8237,
+      "backend": 2,
+      "segment": 5,
+      "epoch": 19,
+      "phase_cycles": 4.80959886,
+      "sigma_cycles": 0.015487
+    },
+    {
+      "t": 157.07932,
+      "freq_mhz": 1900.89,
+      "backend": 2,
+      "segment": 5,
+      "epoch": 19,
+      "phase_cycles": 4.76819399,
+      "sigma_cycles": 0.011247
+    },
+    {
+      "t": 157.32013,
+      "freq_mhz": 809.8311,
+      "backend": 1,
+      "segment": 5,
+      "epoch": 20,
+      "phase_cycles": 4.56760186,
+      "sigma_cycles": 0.011698
+    },
+    {
+      "t": 157.32013,
+      "freq_mhz": 1501.6447,
+      "backend": 2,
+      "segment": 5,
+      "epoch": 20,
+      "phase_cycles": 4.81839734,
+      "sigma_cycles": 0.009318
+    },
+    {
+      "t": 157.32013,
+      "freq_mhz": 1900.939,
+      "backend": 1,
+      "segment": 5,
+      "epoch": 20,
+      "phase_cycles": 4.56362386,
+      "sigma_cycles": 0.018599
+    },
+    {
+      "t": 157.32013,
+      "freq_mhz": 1267.6845,
+      "backend": 2,
+      "segment": 5,
+      "epoch": 20,
+      "phase_cycles": 4.83523581,
+      "sigma_cycles": 0.011863
+    },
+    {
+      "t": 157.32013,
+      "freq_mhz": 2238.7643,
+      "backend": 1,
+      "segment": 5,
+      "epoch": 20,
+      "phase_cycles": 4.57457814,
+      "sigma_cycles": 0.015764
+    },
+    {
+      "t": 157.32013,
+      "freq_mhz": 974.0883,
+      "backend": 1,
+      "segment": 5,
+      "epoch": 20,
+      "phase_cycles": 4.60379254,
+      "sigma_cycles": 0.014398
+    },
+    {
+      "t": 187.12371,
+      "freq_mhz": 1496.7879,
+      "backend": 1,
+      "segment": 6,
+      "epoch": 21,
+      "phase_cycles": 5.47737568,
+      "sigma_cycles": 0.011228
+    },
+    {
+      "t": 187.12371,
+      "freq_mhz": 2232.0219,
+      "backend": 2,
+      "segment": 6,
+      "epoch": 21,
+      "phase_cycles": 5.61300137,
+      "sigma_cycles": 0.017259
+    },
+    {
+      "t": 187.12371,
+      "freq_mhz": 1272.2012,
+      "backend": 1,
+      "segment": 6,
+      "epoch": 21,
+      "phase_cycles": 5.51235134,
+      "sigma_cycles": 0.011967
+    },
+    {
+      "t": 187.12371,
+      "freq_mhz": 814.6516,
+      "backend": 2,
+      "segment": 6,
+      "epoch": 21,
+      "phase_cycles": 5.96085734,
+      "sigma_cycles": 0.014527
+    },
+    {
+      "t": 187.58666,
+      "freq_mhz": 820.6109,
+      "backend": 2,
+      "segment": 6,
+      "epoch": 22,
+      "phase_cycles": 6.03444758,
+      "sigma_cycles": 0.014567
+    },
+    {
+      "t": 187.58666,
+      "freq_mhz": 972.3278,
+      "backend": 1,
+      "segment": 6,
+      "epoch": 22,
+      "phase_cycles": 5.69579023,
+      "sigma_cycles": 0.010629
+    },
+    {
+      "t": 187.58666,
+      "freq_mhz": 2233.5599,
+      "backend": 1,
+      "segment": 6,
+      "epoch": 22,
+      "phase_cycles": 5.4711944,
+      "sigma_cycles": 0.013629
+    },
+    {
+      "t": 187.58666,
+      "freq_mhz": 1267.001,
+      "backend": 1,
+      "segment": 6,
+      "epoch": 22,
+      "phase_cycles": 5.59246023,
+      "sigma_cycles": 0.009729
+    },
+    {
+      "t": 187.58666,
+      "freq_mhz": 1906.6634,
+      "backend": 2,
+      "segment": 6,
+      "epoch": 22,
+      "phase_cycles": 5.68694309,
+      "sigma_cycles": 0.011936
+    },
+    {
+      "t": 187.58666,
+      "freq_mhz": 1504.2182,
+      "backend": 2,
+      "segment": 6,
+      "epoch": 22,
+      "phase_cycles": 5.77561871,
+      "sigma_cycles": 0.018718
+    },
+    {
+      "t": 187.78583,
+      "freq_mhz": 990.0138,
+      "backend": 1,
+      "segment": 6,
+      "epoch": 23,
+      "phase_cycles": 5.64523079,
+      "sigma_cycles": 0.012401
+    },
+    {
+      "t": 187.78583,
+      "freq_mhz": 811.9621,
+      "backend": 1,
+      "segment": 6,
+      "epoch": 23,
+      "phase_cycles": 5.72602636,
+      "sigma_cycles": 0.016145
+    },
+    {
+      "t": 187.78583,
+      "freq_mhz": 2237.9829,
+      "backend": 1,
+      "segment": 6,
+      "epoch": 23,
+      "phase_cycles": 5.45634995,
+      "sigma_cycles": 0.010305
+    },
+    {
+      "t": 187.78583,
+      "freq_mhz": 1900.4465,
+      "backend": 1,
+      "segment": 6,
+      "epoch": 23,
+      "phase_cycles": 5.48357118,
+      "sigma_cycles": 0.012994
+    },
+    {
+      "t": 187.78583,
+      "freq_mhz": 1490.8514,
+      "backend": 2,
+      "segment": 6,
+      "epoch": 23,
+      "phase_cycles": 5.75111833,
+      "sigma_cycles": 0.013252
+    },
+    {
+      "t": 187.78583,
+      "freq_mhz": 1250.0086,
+      "backend": 2,
+      "segment": 6,
+      "epoch": 23,
+      "phase_cycles": 5.82174982,
+      "sigma_cycles": 0.01895
+    },
+    {
+      "t": 217.99704,
+      "freq_mhz": 983.0484,
+      "backend": 1,
+      "segment": 7,
+      "epoch": 24,
+      "phase_cycles": 6.19471007,
+      "sigma_cycles": 0.015492
+    },
+    {
+      "t": 217.99704,
+      "freq_mhz": 1259.8328,
+      "backend": 1,
+      "segment": 7,
+      "epoch": 24,
+      "phase_cycles": 6.01201902,
+      "sigma_cycles": 0.011302
+    },
+    {
+      "t": 217.99704,
+      "freq_mhz": 1506.678,
+      "backend": 2,
+      "segment": 7,
+      "epoch": 24,
+      "phase_cycles": 6.13697192,
+      "sigma_cycles": 0.015947
+    },
+    {
+      "t": 217.99704,
+      "freq_mhz": 2241.4586,
+      "backend": 1,
+      "segment": 7,
+      "epoch": 24,
+      "phase_cycles": 5.78001455,
+      "sigma_cycles": 0.010283
+    },
+    {
+      "t": 217.99704,
+      "freq_mhz": 826.2325,
+      "backend": 2,
+      "segment": 7,
+      "epoch": 24,
+      "phase_cycles": 6.61164193,
+      "sigma_cycles": 0.016041
+    },
+    {
+      "t": 217.99704,
+      "freq_mhz": 1912.7361,
+      "backend": 2,
+      "segment": 7,
+      "epoch": 24,
+      "phase_cycles": 6.0225307,
+      "sigma_cycles": 0.017043
+    },
+    {
+      "t": 218.25464,
+      "freq_mhz": 1255.7155,
+      "backend": 2,
+      "segment": 7,
+      "epoch": 25,
+      "phase_cycles": 6.33168672,
+      "sigma_cycles": 0.01763
+    },
+    {
+      "t": 218.25464,
+      "freq_mhz": 992.3213,
+      "backend": 1,
+      "segment": 7,
+      "epoch": 25,
+      "phase_cycles": 6.21400084,
+      "sigma_cycles": 0.009592
+    },
+    {
+      "t": 218.25464,
+      "freq_mhz": 1898.0387,
+      "backend": 1,
+      "segment": 7,
+      "epoch": 25,
+      "phase_cycles": 5.8798067,
+      "sigma_cycles": 0.012821
+    },
+    {
+      "t": 218.25464,
+      "freq_mhz": 2241.4066,
+      "backend": 1,
+      "segment": 7,
+      "epoch": 25,
+      "phase_cycles": 5.80889872,
+      "sigma_cycles": 0.018411
+    },
+    {
+      "t": 218.25464,
+      "freq_mhz": 820.4091,
+      "backend": 1,
+      "segment": 7,
+      "epoch": 25,
+      "phase_cycles": 6.39852883,
+      "sigma_cycles": 0.013704
+    },
+    {
+      "t": 218.25464,
+      "freq_mhz": 1494.5174,
+      "backend": 2,
+      "segment": 7,
+      "epoch": 25,
+      "phase_cycles": 6.19494015,
+      "sigma_cycles": 0.011056
+    },
+    {
+      "t": 218.5941,
+      "freq_mhz": 1262.4102,
+      "backend": 2,
+      "segment": 7,
+      "epoch": 26,
+      "phase_cycles": 6.27674788,
+      "sigma_cycles": 0.009634
+    },
+    {
+      "t": 218.5941,
+      "freq_mhz": 2232.6175,
+      "backend": 2,
+      "segment": 7,
+      "epoch": 26,
+      "phase_cycles": 6.00247038,
+      "sigma_cycles": 0.017151
+    },
+    {
+      "t": 218.5941,
+      "freq_mhz": 1499.4452,
+      "backend": 1,
+      "segment": 7,
+      "epoch": 26,
+      "phase_cycles": 5.9549583,
+      "sigma_cycles": 0.018587
+    },
+    {
+      "t": 218.5941,
+      "freq_mhz": 831.0102,
+      "backend": 1,
+      "segment": 7,
+      "epoch": 26,
+      "phase_cycles": 6.36098906,
+      "sigma_cycles": 0.009601
+    },
+    {
+      "t": 219.15173,
+      "freq_mhz": 2231.7629,
+      "backend": 2,
+      "segment": 7,
+      "epoch": 27,
+      "phase_cycles": 6.05707753,
+      "sigma_cycles": 0.011284
+    },
+    {
+      "t": 219.15173,
+      "freq_mhz": 1496.8713,
+      "backend": 1,
+      "segment": 7,
+      "epoch": 27,
+      "phase_cycles": 5.96374991,
+      "sigma_cycles": 0.01335
+    },
+    {
+      "t": 219.15173,
+      "freq_mhz": 1253.8739,
+      "backend": 1,
+      "segment": 7,
+      "epoch": 27,
+      "phase_cycles": 6.06751242,
+      "sigma_cycles": 0.01053
+    },
+    {
+      "t": 219.15173,
+      "freq_mhz": 1887.3016,
+      "backend": 2,
+      "segment": 7,
+      "epoch": 27,
+      "phase_cycles": 6.10830523,
+      "sigma_cycles": 0.01763
+    },
+    {
+      "t": 219.15173,
+      "freq_mhz": 814.5462,
+      "backend": 2,
+      "segment": 7,
+      "epoch": 27,
+      "phase_cycles": 6.70533286,
+      "sigma_cycles": 0.010976
+    },
+    {
+      "t": 219.15173,
+      "freq_mhz": 980.9295,
+      "backend": 2,
+      "segment": 7,
+      "epoch": 27,
+      "phase_cycles": 6.51131107,
+      "sigma_cycles": 0.010314
+    }
+  ],
+  "calibration": [
+    {
+      "t": 17.32122,
+      "backend": 1,
+      "freq_mhz": 985.4529,
+      "offset_cycles": 0.10379782,
+      "sigma_cycles": 0.010083
+    },
+    {
+      "t": 42.03146,
+      "backend": 1,
+      "freq_mhz": 1256.0485,
+      "offset_cycles": 0.10880641,
+      "sigma_cycles": 0.012029
+    },
+    {
+      "t": 64.858,
+      "backend": 1,
+      "freq_mhz": 1509.0357,
+      "offset_cycles": 0.08573929,
+      "sigma_cycles": 0.010901
+    },
+    {
+      "t": 86.90015,
+      "backend": 1,
+      "freq_mhz": 1893.871,
+      "offset_cycles": 0.11788741,
+      "sigma_cycles": 0.013595
+    },
+    {
+      "t": 114.35648,
+      "backend": 1,
+      "freq_mhz": 2244.6776,
+      "offset_cycles": 0.11017404,
+      "sigma_cycles": 0.00909
+    },
+    {
+      "t": 132.84071,
+      "backend": 1,
+      "freq_mhz": 808.84,
+      "offset_cycles": 0.09789605,
+      "sigma_cycles": 0.007784
+    },
+    {
+      "t": 150.58154,
+      "backend": 1,
+      "freq_mhz": 993.7263,
+      "offset_cycles": 0.1223995,
+      "sigma_cycles": 0.011742
+    },
+    {
+      "t": 181.56753,
+      "backend": 1,
+      "freq_mhz": 1269.4941,
+      "offset_cycles": 0.12697371,
+      "sigma_cycles": 0.013069
+    },
+    {
+      "t": 197.32519,
+      "backend": 1,
+      "freq_mhz": 1491.7087,
+      "offset_cycles": 0.10302427,
+      "sigma_cycles": 0.009679
+    },
+    {
+      "t": 228.87263,
+      "backend": 1,
+      "freq_mhz": 1888.1844,
+      "offset_cycles": 0.09213625,
+      "sigma_cycles": 0.010614
+    },
+    {
+      "t": 19.65889,
+      "backend": 2,
+      "freq_mhz": 1248.9499,
+      "offset_cycles": -0.01959925,
+      "sigma_cycles": 0.011245
+    },
+    {
+      "t": 37.85008,
+      "backend": 2,
+      "freq_mhz": 1497.5363,
+      "offset_cycles": -0.02277352,
+      "sigma_cycles": 0.013676
+    },
+    {
+      "t": 61.98395,
+      "backend": 2,
+      "freq_mhz": 1887.0467,
+      "offset_cycles": -0.03586392,
+      "sigma_cycles": 0.007847
+    },
+    {
+      "t": 89.08153,
+      "backend": 2,
+      "freq_mhz": 2234.6943,
+      "offset_cycles": -0.05697431,
+      "sigma_cycles": 0.009039
+    },
+    {
+      "t": 113.91812,
+      "backend": 2,
+      "freq_mhz": 828.7668,
+      "offset_cycles": 0.02893503,
+      "sigma_cycles": 0.013494
+    },
+    {
+      "t": 135.1289,
+      "backend": 2,
+      "freq_mhz": 994.7039,
+      "offset_cycles": 0.3684238,
+      "sigma_cycles": 0.007292
+    },
+    {
+      "t": 159.59076,
+      "backend": 2,
+      "freq_mhz": 1254.6013,
+      "offset_cycles": 0.36186149,
+      "sigma_cycles": 0.013661
+    },
+    {
+      "t": 180.31357,
+      "backend": 2,
+      "freq_mhz": 1494.2532,
+      "offset_cycles": 0.33456129,
+      "sigma_cycles": 0.009467
+    },
+    {
+      "t": 199.31779,
+      "backend": 2,
+      "freq_mhz": 1897.1416,
+      "offset_cycles": 0.32212496,
+      "sigma_cycles": 0.013728
+    },
+    {
+      "t": 227.52079,
+      "backend": 2,
+      "freq_mhz": 2242.4899,
+      "offset_cycles": 0.31213281,
+      "sigma_cycles": 0.007322
+    }
+  ],
+  "prediction": [
+    {
+      "t": 201.40829,
+      "freq_mhz": 2243.8737,
+      "backend": 2
+    },
+    {
+      "t": 216.51093,
+      "freq_mhz": 1496.7154,
+      "backend": 0
+    },
+    {
+      "t": 42.83966,
+      "freq_mhz": 1904.6019,
+      "backend": 1
+    },
+    {
+      "t": 212.99846,
+      "freq_mhz": 974.5846,
+      "backend": 2
+    },
+    {
+      "t": 51.96622,
+      "freq_mhz": 2229.6326,
+      "backend": 2
+    },
+    {
+      "t": 192.48803,
+      "freq_mhz": 973.0007,
+      "backend": 1
+    },
+    {
+      "t": 177.06988,
+      "freq_mhz": 986.85,
+      "backend": 2
+    },
+    {
+      "t": 69.83874,
+      "freq_mhz": 1260.4781,
+      "backend": 1
+    },
+    {
+      "t": 234.68359,
+      "freq_mhz": 979.308,
+      "backend": 1
+    },
+    {
+      "t": 137.85491,
+      "freq_mhz": 817.0387,
+      "backend": 2
+    }
+  ]
+}

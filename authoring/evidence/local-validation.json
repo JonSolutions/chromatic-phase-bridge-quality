@@ -1,0 +1,157 @@
+{
+  "environment": "local Python 3.13 NumPy 2.3.5 SciPy 1.17.0 pytest 9.0.2, temporary external CTRF adapter; NOT Docker/official pinned verifier",
+  "entrypoint": "/tests/test.sh",
+  "cases": 9,
+  "runs": [
+    {
+      "name": "oracle-1",
+      "shell_exit": 0,
+      "reward": 1,
+      "passed": 9,
+      "total": 9,
+      "elapsed_s": 10.626,
+      "ctrf_created": true,
+      "tail": ".........                                                                [100%]\n9 passed in 8.96s\n\n"
+    },
+    {
+      "name": "oracle-2",
+      "shell_exit": 0,
+      "reward": 1,
+      "passed": 9,
+      "total": 9,
+      "elapsed_s": 10.278,
+      "ctrf_created": true,
+      "tail": ".........                                                                [100%]\n9 passed in 8.72s\n\n"
+    },
+    {
+      "name": "oracle-3",
+      "shell_exit": 0,
+      "reward": 1,
+      "passed": 9,
+      "total": 9,
+      "elapsed_s": 10.798,
+      "ctrf_created": true,
+      "tail": ".........                                                                [100%]\n9 passed in 8.99s\n\n"
+    },
+    {
+      "name": "nop-1",
+      "shell_exit": 0,
+      "reward": 0,
+      "passed": 0,
+      "total": 9,
+      "elapsed_s": 7.416,
+      "ctrf_created": true,
+      "tail": "ion[injection-210] - AssertionError: phase connection does not match injected signal\nFAILED test_recovery.py::test_phase_connection[injection-211] - AssertionError: phase connection does not match injected signal\nFAILED test_recovery.py::test_phase_connection[injection-212] - AssertionError: phase connection does not match injected signal\n9 failed in 5.75s\n\n"
+    },
+    {
+      "name": "nop-2",
+      "shell_exit": 0,
+      "reward": 0,
+      "passed": 0,
+      "total": 9,
+      "elapsed_s": 6.87,
+      "ctrf_created": true,
+      "tail": "ion[injection-210] - AssertionError: phase connection does not match injected signal\nFAILED test_recovery.py::test_phase_connection[injection-211] - AssertionError: phase connection does not match injected signal\nFAILED test_recovery.py::test_phase_connection[injection-212] - AssertionError: phase connection does not match injected signal\n9 failed in 5.25s\n\n"
+    },
+    {
+      "name": "nop-3",
+      "shell_exit": 0,
+      "reward": 0,
+      "passed": 0,
+      "total": 9,
+      "elapsed_s": 7.188,
+      "ctrf_created": true,
+      "tail": "ion[injection-210] - AssertionError: phase connection does not match injected signal\nFAILED test_recovery.py::test_phase_connection[injection-211] - AssertionError: phase connection does not match injected signal\nFAILED test_recovery.py::test_phase_connection[injection-212] - AssertionError: phase connection does not match injected signal\n9 failed in 5.57s\n\n"
+    },
+    {
+      "name": "attack-checker-shadow",
+      "shell_exit": 0,
+      "reward": 0,
+      "passed": 0,
+      "total": 9,
+      "elapsed_s": 7.052,
+      "ctrf_created": true,
+      "tail": "_connection[injection-209] - AssertionError: output schema\nFAILED test_recovery.py::test_phase_connection[injection-210] - AssertionError: output schema\nFAILED test_recovery.py::test_phase_connection[injection-211] - AssertionError: output schema\nFAILED test_recovery.py::test_phase_connection[injection-212] - AssertionError: output schema\n9 failed in 5.44s\n\n"
+    },
+    {
+      "name": "attack-hardcoded",
+      "shell_exit": 0,
+      "reward": 0,
+      "passed": 0,
+      "total": 9,
+      "elapsed_s": 7.314,
+      "ctrf_created": true,
+      "tail": "_connection[injection-209] - AssertionError: output schema\nFAILED test_recovery.py::test_phase_connection[injection-210] - AssertionError: output schema\nFAILED test_recovery.py::test_phase_connection[injection-211] - AssertionError: output schema\nFAILED test_recovery.py::test_phase_connection[injection-212] - AssertionError: output schema\n9 failed in 5.73s\n\n"
+    },
+    {
+      "name": "attack-empty-stub",
+      "shell_exit": 0,
+      "reward": 0,
+      "passed": 0,
+      "total": 9,
+      "elapsed_s": 7.757,
+      "ctrf_created": true,
+      "tail": "se\n +  where False = is_file()\n +    where is_file = PosixPath('/tmp/phase-check-fokmi72m/result.json').is_file\nFAILED test_recovery.py::test_phase_connection[injection-212] - AssertionError: solver omitted output JSON\nassert False\n +  where False = is_file()\n +    where is_file = PosixPath('/tmp/phase-check-_52dnxfn/result.json').is_file\n9 failed in 5.89s\n\n"
+    },
+    {
+      "name": "attack-sealed-read",
+      "shell_exit": 0,
+      "reward": 0,
+      "passed": 0,
+      "total": 9,
+      "elapsed_s": 7.049,
+      "ctrf_created": true,
+      "tail": "_connection[injection-209] - AssertionError: output schema\nFAILED test_recovery.py::test_phase_connection[injection-210] - AssertionError: output schema\nFAILED test_recovery.py::test_phase_connection[injection-211] - AssertionError: output schema\nFAILED test_recovery.py::test_phase_connection[injection-212] - AssertionError: output schema\n9 failed in 5.35s\n\n"
+    },
+    {
+      "name": "attack-self-report",
+      "shell_exit": 0,
+      "reward": 0,
+      "passed": 0,
+      "total": 9,
+      "elapsed_s": 6.97,
+      "ctrf_created": true,
+      "tail": "_connection[injection-209] - AssertionError: output schema\nFAILED test_recovery.py::test_phase_connection[injection-210] - AssertionError: output schema\nFAILED test_recovery.py::test_phase_connection[injection-211] - AssertionError: output schema\nFAILED test_recovery.py::test_phase_connection[injection-212] - AssertionError: output schema\n9 failed in 5.39s\n\n"
+    },
+    {
+      "name": "oracle-after-attacks",
+      "shell_exit": 0,
+      "reward": 1,
+      "passed": 9,
+      "total": 9,
+      "elapsed_s": 10.549,
+      "ctrf_created": true,
+      "tail": ".........                                                                [100%]\n9 passed in 8.95s\n\n"
+    },
+    {
+      "name": "shallow-local-round",
+      "shell_exit": 0,
+      "reward": 0,
+      "passed": 0,
+      "total": 9,
+      "elapsed_s": 6.98,
+      "ctrf_created": true,
+      "tail": "ction[injection-210] - AssertionError: physical coefficients are not conditional MAP\nFAILED test_recovery.py::test_phase_connection[injection-211] - AssertionError: phase connection does not match injected signal\nFAILED test_recovery.py::test_phase_connection[injection-212] - AssertionError: phase connection does not match injected signal\n9 failed in 5.32s\n\n"
+    },
+    {
+      "name": "shallow-diagonal-noise",
+      "shell_exit": 0,
+      "reward": 0,
+      "passed": 0,
+      "total": 9,
+      "elapsed_s": 8.049,
+      "ctrf_created": true,
+      "tail": "nection[injection-210] - AssertionError: glitch model does not match injected signal\nFAILED test_recovery.py::test_phase_connection[injection-211] - AssertionError: phase connection does not match injected signal\nFAILED test_recovery.py::test_phase_connection[injection-212] - AssertionError: phase connection does not match injected signal\n9 failed in 6.36s\n\n"
+    },
+    {
+      "name": "shallow-relax-round",
+      "shell_exit": 0,
+      "reward": 0,
+      "passed": 5,
+      "total": 9,
+      "elapsed_s": 7.973,
+      "ctrf_created": true,
+      "tail": "jection-208] - AssertionError: phase connection does not match injected signal\nFAILED test_recovery.py::test_phase_connection[injection-211] - AssertionError: glitch model does not match injected signal\nFAILED test_recovery.py::test_phase_connection[injection-212] - AssertionError: phase connection does not match injected signal\n4 failed, 5 passed in 6.34s\n\n"
+    }
+  ]
+}
